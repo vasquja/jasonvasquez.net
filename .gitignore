@@ -1,0 +1,5 @@
+# LinkedIn exports hold private data (birth date, address, contacts, messages).
+# This repository is public: never commit one.
+*.zip
+*LinkedInDataExport*/
+__pycache__/

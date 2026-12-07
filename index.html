@@ -223,6 +223,7 @@
   .org { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.25rem 1rem; margin: 0 0 1.5rem; }
   .org strong { color: var(--fg); font-size: 1.15rem; font-weight: 600; letter-spacing: -0.01em; }
   .org span { font-family: var(--mono); font-size: 0.8rem; color: var(--muted); }
+  .timeline + .org { margin-top: 3rem; }
   .timeline { position: relative; margin: 0; padding: 0 0 0 1.75rem; list-style: none; }
   .timeline::before {
     content: "";
@@ -383,6 +384,7 @@
     p { margin-bottom: 0.45rem; }
 
     .org { margin-bottom: 0.6rem; }
+    .timeline + .org { margin-top: 0.9rem; }
     .org strong { font-size: 1.05rem; }
     .timeline { padding-left: 0; }
     .timeline::before, .job::before { display: none; }
@@ -425,7 +427,7 @@
 <div class="shell">
   <header class="side">
     <img class="avatar" src="headshot.jpg" width="600" height="600" alt="">
-    <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Senior Detection Engineer · Bloomberg</p>
+    <p class="eyebrow"><span class="dot" aria-hidden="true"></span><!-- linkedin:role -->Senior Detection Engineer · Bloomberg<!-- /linkedin:role --></p>
     <h1>Jason Vasquez</h1>
     <p class="lead">I build <strong>LLM agents that research, write, and tune detections</strong>, and I treat what they can reach as attack surface. 13+&nbsp;years at Bloomberg, from the service desk to detection-as-code.</p>
     <nav aria-label="Sections">
@@ -448,8 +450,10 @@
   <main id="content">
     <section id="about">
       <h2>About</h2>
+      <!-- linkedin:about -->
       <p>I joined Bloomberg in 2012 on the service desk and moved through security architecture, threat hunting, and incident response into detection engineering, so I write detections with a working memory of how alerts get triaged, escalated, and investigated.</p>
       <p>Much of my work now goes into LLM agents for the detection lifecycle. My view: an agent should run as a least-privilege identity, see no more sensitive data than its task needs, and earn trust only when its output holds up against live data.</p>
+      <!-- /linkedin:about -->
       <ul class="stats">
         <li><b>13+<small>yrs</small></b><span>at Bloomberg, across five roles</span></li>
         <li><b>3.5<small>h/day</small></b><span>average team tuning time saved by the agent</span></li>
@@ -460,6 +464,7 @@
 
     <section id="experience">
       <h2>Experience</h2>
+      <!-- linkedin:experience -->
       <p class="org"><strong>Bloomberg L.P.</strong><span>2012 to present</span></p>
       <ol class="timeline">
         <li class="job current">
@@ -525,11 +530,13 @@
           <p class="job-sub">New York City metro area</p>
         </li>
       </ol>
+      <!-- /linkedin:experience -->
     </section>
 
     <section id="projects">
       <h2>Projects and open source</h2>
       <div class="cards">
+        <!-- linkedin:projects -->
         <article class="card">
           <p class="kicker">Detection research</p>
           <h3><a href="https://github.com/vasquja/det-eng" data-print="github.com/vasquja/det-eng">det-eng: AI-written detections that have to prove they work<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></h3>
@@ -540,18 +547,22 @@
           <h3><a href="https://github.com/SigmaHQ/sigma/pull/5251" data-print="github.com/SigmaHQ/sigma/pull/5251">SigmaHQ contributor<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></h3>
           <p>Merged fix to Sigma, the open standard for vendor-agnostic detection rules: tightened the Windows Ping Hex IP rule to require a hex-encoded IPv4 address (0x plus eight hex digits), not just any 0x in the ping command line.</p>
         </article>
+        <!-- /linkedin:projects -->
       </div>
     </section>
 
     <section id="credentials">
       <h2>Certifications and training</h2>
       <ul class="certs">
+        <!-- linkedin:certifications -->
         <li><b>GPEN</b><span>GIAC Penetration Tester</span><small>SEC560 · held 2018 to 2022</small></li>
         <li><b>GCUX</b><span>GIAC Certified UNIX Security Administrator</span><small>SEC506 · held 2017 to 2021</small></li>
         <li><b>GCCC</b><span>GIAC Critical Controls Certification</span><small>SEC566 · held 2017 to 2021</small></li>
+        <!-- /linkedin:certifications -->
       </ul>
       <h3 class="subhead">SANS training</h3>
       <ul class="courses">
+        <!-- linkedin:courses -->
         <li><code>FOR608</code><span>Enterprise-Class Incident Response and Threat Hunting</span></li>
         <li><code>SEC401</code><span>Security Essentials</span></li>
         <li><code>SEC503</code><span>Network Monitoring and Threat Detection In-Depth</span></li>
@@ -563,12 +574,14 @@
         <li><code>SEC579</code><span>Virtualization and Cloud Security</span></li>
         <li><code>SEC660</code><span>Advanced Penetration Testing, Exploit Development, and Ethical Hacking</span></li>
         <li><code>SEC760</code><span>Advanced Exploit Development for Penetration Testers</span></li>
+        <!-- /linkedin:courses -->
       </ul>
     </section>
 
     <section id="skills">
       <h2>Skills</h2>
       <div class="skill-groups">
+        <!-- linkedin:skills -->
         <div>
           <h3>Detection engineering</h3>
           <ul class="tags">
@@ -620,6 +633,7 @@
             <li>GitHub Actions</li>
           </ul>
         </div>
+        <!-- /linkedin:skills -->
       </div>
     </section>
 
