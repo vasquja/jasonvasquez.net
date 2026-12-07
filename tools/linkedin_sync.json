@@ -1,0 +1,60 @@
+{
+  "emphasis": [
+    "saves the team an average of 3.5 hours per day"
+  ],
+  "teams": {
+    "Senior Detection Engineer": "Detection Engineering",
+    "Senior Analyst": "Cyber Incident Response Team",
+    "Security Analyst / Architect": "Security Architecture and Engineering"
+  },
+  "project_kickers": {
+    "https://github.com/vasquja/det-eng": "Detection research",
+    "https://github.com/SigmaHQ/sigma/pull/5251": "Open source"
+  },
+  "certifications": {
+    "GIAC Penetration Tester": { "abbr": "GPEN", "note": "SEC560" },
+    "GIAC Certified UNIX Security Administrator": { "abbr": "GCUX", "note": "SEC506" },
+    "GIAC Critical Controls Certification": { "abbr": "GCCC", "note": "SEC566" }
+  },
+  "skill_groups": {
+    "Detection engineering": [
+      "Detection-as-code",
+      "Sigma",
+      "Detection tuning",
+      "MITRE ATT&CK",
+      "Detection validation in CI",
+      "Attack simulation",
+      "Threat hunting",
+      "Threat modeling",
+      "macOS and Linux detection"
+    ],
+    "AI agents": [
+      "LLM agents",
+      "Agent guardrails",
+      "MCP tool design",
+      "Prompt engineering",
+      "Agent skills",
+      "Subagent orchestration"
+    ],
+    "DFIR and intelligence": [
+      "Incident response",
+      "Digital forensics",
+      "Cyber threat intelligence"
+    ],
+    "Platforms and code": [
+      "Splunk",
+      "LogScale",
+      "CrowdStrike",
+      "Jamf Protect",
+      "Tines",
+      "AWS CloudTrail",
+      "Azure and GCP audit logs",
+      "EDR",
+      "ITDR",
+      "auditd",
+      "Kubernetes audit logs",
+      "Python",
+      "GitHub Actions"
+    ]
+  }
+}
